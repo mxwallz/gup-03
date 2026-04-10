@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Botox and Fillers in San Francisco — Serenity Aesthetics & Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --warm-dark: #1e1a14;
+      --charcoal: #2c2c2c;
+      --gold: #b8935a;
+      --gold-light: #d4a96a;
+      --cream: #f8f4ef;
+      --warm-white: #fdfbf8;
+      --text: #1e1a14;
+      --text-light: #6b6460;
+      --border: #e5ddd4;
+      --accent-bg: #f2ece4;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #fff;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--warm-dark); }
+    .nav-sub { font-size: 12px; color: var(--text-light); font-weight: 400; margin-left: 10px; letter-spacing: 0.04em; }
+    .nav-cta {
+      background: var(--warm-dark);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 3px;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: #2c2419; }
+    @media (max-width: 640px) { nav { padding: 14px 20px; } .nav-sub { display: none; } }
+
+    /* HERO */
+    .hero {
+      background: var(--warm-dark);
+      color: #fff;
+      padding: 100px 48px 90px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(34px, 5vw, 58px);
+      font-weight: 300;
+      line-height: 1.2;
+      max-width: 820px;
+      color: #fff;
+      margin-bottom: 24px;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+    .hero-sub {
+      font-size: 17px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.70);
+      max-width: 580px;
+      margin-bottom: 44px;
+      line-height: 1.65;
+    }
+    .hero-cta-group { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      background: var(--gold);
+      color: #fff;
+      text-decoration: none;
+      padding: 16px 34px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--gold-light); }
+    .btn-ghost {
+      background: transparent;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      padding: 16px 34px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(255,255,255,0.28);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-ghost:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+    @media (max-width: 640px) { .hero { padding: 70px 24px 60px; } }
+
+    /* TRUST STRIP */
+    .trust-strip {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 52px;
+      flex-wrap: wrap;
+    }
+    .trust-item { display: flex; align-items: center; gap: 10px; }
+    .trust-icon {
+      width: 32px; height: 32px;
+      background: var(--warm-dark);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .trust-icon svg { width: 16px; height: 16px; fill: var(--gold-light); }
+    .trust-text-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--warm-dark); display: block; }
+    .trust-text-sub { font-size: 12px; color: var(--text-light); display: block; }
+    @media (max-width: 640px) { .trust-strip { padding: 22px 20px; gap: 28px; } }
+
+    /* SECTIONS */
+    section { max-width: 860px; margin: 0 auto; padding: 80px 40px; }
+    .section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .section-h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 300; line-height: 1.2;
+      color: var(--warm-dark); margin-bottom: 24px;
+    }
+    .section-h2 em { font-style: italic; color: var(--gold); }
+    .section-body { font-size: 16px; color: var(--text-light); line-height: 1.75; }
+    .section-body p { margin-bottom: 18px; }
+    .section-body p:last-child { margin-bottom: 0; }
+    .divider { border: none; border-top: 1px solid var(--border); max-width: 860px; margin: 0 auto; }
+
+    /* CREDENTIAL HIGHLIGHT */
+    .black-diamond-block {
+      background: var(--warm-dark);
+      color: #fff;
+      border-radius: 6px;
+      padding: 44px 40px;
+      margin-top: 44px;
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      flex-wrap: wrap;
+    }
+    .diamond-icon {
+      width: 64px; height: 64px; flex-shrink: 0;
+      border: 2px solid var(--gold);
+      border-radius: 4px;
+      transform: rotate(45deg);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .diamond-icon-inner {
+      transform: rotate(-45deg);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      text-align: center;
+      line-height: 1.2;
+    }
+    .diamond-text-label { font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 8px; }
+    .diamond-text-title { font-size: 22px; font-weight: 600; color: #fff; margin-bottom: 8px; line-height: 1.3; }
+    .diamond-text-sub { font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.6; }
+
+    /* TEAM SECTION */
+    .team-section { background: var(--accent-bg); padding: 80px 48px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .team-inner { max-width: 860px; margin: 0 auto; }
+    .founder-block { display: grid; grid-template-columns: 1fr 2fr; gap: 44px; align-items: start; margin-top: 36px; }
+    .founder-meta { }
+    .founder-name { font-size: 20px; font-weight: 600; color: var(--warm-dark); margin-bottom: 4px; }
+    .founder-title { font-size: 13px; color: var(--text-light); margin-bottom: 20px; }
+    .founder-cred-list { list-style: none; }
+    .founder-cred-list li {
+      font-size: 13px; color: var(--text-light); padding: 8px 0;
+      border-bottom: 1px solid var(--border); display: flex; align-items: flex-start; gap: 8px;
+    }
+    .founder-cred-list li::before { content: '—'; color: var(--gold); flex-shrink: 0; }
+    .founder-bio { font-size: 16px; color: var(--text-light); line-height: 1.75; }
+    .founder-bio p { margin-bottom: 16px; }
+    @media (max-width: 640px) { .founder-block { grid-template-columns: 1fr; } .team-section { padding: 60px 24px; } }
+
+    /* KOREAN TECHNIQUE */
+    .technique-section { max-width: 860px; margin: 0 auto; padding: 80px 40px; }
+    .technique-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 40px; }
+    .technique-card { background: var(--cream); border: 1px solid var(--border); border-radius: 4px; padding: 28px 24px; }
+    .tech-label { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+    .tech-title { font-size: 15px; font-weight: 600; color: var(--warm-dark); margin-bottom: 8px; }
+    .tech-body { font-size: 14px; color: var(--text-light); line-height: 1.65; }
+
+    /* REVIEWS */
+    .reviews-section { background: var(--warm-white); padding: 80px 48px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .reviews-inner { max-width: 860px; margin: 0 auto; }
+    .reviews-stats { display: flex; gap: 52px; flex-wrap: wrap; margin-bottom: 52px; }
+    .review-stat { text-align: left; }
+    .stat-number { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 48px; font-weight: 300; color: var(--warm-dark); line-height: 1; margin-bottom: 4px; }
+    .stat-label { font-size: 13px; color: var(--text-light); }
+    .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .review-card { background: #fff; border: 1px solid var(--border); border-radius: 4px; padding: 28px 24px; }
+    .review-stars { color: var(--gold); font-size: 14px; letter-spacing: 2px; margin-bottom: 12px; }
+    .review-quote { font-size: 15px; font-style: italic; color: var(--text); line-height: 1.65; margin-bottom: 14px; }
+    .review-source { font-size: 12px; color: var(--text-light); }
+
+    /* LOCATIONS */
+    .locations-section { max-width: 860px; margin: 0 auto; padding: 80px 40px; }
+    .locations-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+    .location-card { background: var(--cream); border: 1px solid var(--border); border-radius: 4px; padding: 32px 28px; }
+    .location-label { font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .location-name { font-size: 18px; font-weight: 600; color: var(--warm-dark); margin-bottom: 6px; }
+    .location-address { font-size: 14px; color: var(--text-light); margin-bottom: 16px; line-height: 1.5; }
+    .location-phone { font-size: 14px; color: var(--warm-dark); font-weight: 500; text-decoration: none; display: block; margin-bottom: 4px; }
+    .location-hours { font-size: 13px; color: var(--text-light); }
+    @media (max-width: 640px) { .locations-grid { grid-template-columns: 1fr; } }
+
+    /* CTA FORM */
+    .cta-section { background: var(--cream); padding: 90px 48px; border-top: 1px solid var(--border); }
+    .cta-inner { max-width: 640px; margin: 0 auto; text-align: center; }
+    .cta-label { font-size: 11px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .cta-h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(28px, 4vw, 44px); font-weight: 300; color: var(--warm-dark); line-height: 1.2; margin-bottom: 20px; }
+    .cta-sub { font-size: 16px; color: var(--text-light); line-height: 1.7; margin-bottom: 40px; }
+    .cta-form { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 36px 32px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label { font-size: 12px; font-weight: 500; color: var(--text-light); letter-spacing: 0.04em; }
+    .form-group input, .form-group select, .form-group textarea {
+      border: 1px solid var(--border); border-radius: 3px; padding: 11px 14px;
+      font-size: 14px; font-family: inherit; color: var(--text); outline: none;
+      transition: border-color 0.2s; background: var(--warm-white);
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--warm-dark); }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+    .form-full { grid-column: 1 / -1; }
+    .form-submit {
+      width: 100%; background: var(--warm-dark); color: #fff; border: none; border-radius: 3px;
+      padding: 16px; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      cursor: pointer; margin-top: 8px; transition: background 0.2s;
+    }
+    .form-submit:hover { background: #2c2419; }
+    .form-note { font-size: 12px; color: var(--text-light); margin-top: 14px; text-align: center; }
+    @media (max-width: 640px) { .form-row { grid-template-columns: 1fr; } .cta-section { padding: 60px 24px; } }
+
+    /* FOOTER */
+    footer { background: var(--warm-dark); color: rgba(255,255,255,0.55); text-align: center; padding: 28px 48px; font-size: 13px; }
+    footer strong { color: rgba(255,255,255,0.85); }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div style="display:flex;align-items:center;">
+    <span class="nav-logo">Serenity Aesthetics</span>
+    <span class="nav-sub">San Francisco + Burlingame</span>
+  </div>
+  <a href="#consult" class="nav-cta">Book a Consultation</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-eyebrow">Allergan Black Diamond — Top 25 Injectable Practice in the Nation</p>
+  <h1>Korean precision technique. <em>18 years</em> in San Francisco. Two locations.</h1>
+  <p class="hero-sub">Advanced injectable training from top South Korean surgeons. Allergan's highest volume certification. Natural results — because that's what the technique is built for.</p>
+  <div class="hero-cta-group">
+    <a href="#consult" class="btn-primary">Book a Consultation</a>
+    <a href="#technique" class="btn-ghost">The Korean Technique</a>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg viewBox="0 0 20 20"><path d="M10 1l2.39 6.26L18 7.64l-4.5 4.01 1.56 6.35L10 14.77 4.94 18l1.56-6.35L2 7.64l5.61-.38z"/></svg>
+    </div>
+    <div>
+      <span class="trust-text-label">Allergan Black Diamond</span>
+      <span class="trust-text-sub">Top 25 Injectable Practice, Nationwide</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg viewBox="0 0 20 20"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm-1 15l-4-4 1.41-1.41L9 12.17l6.59-6.58L17 7l-8 8z"/></svg>
+    </div>
+    <div>
+      <span class="trust-text-label">Korean Technique</span>
+      <span class="trust-text-sub">Precision micro-placement — trained in South Korea</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16A8 8 0 0010 2zm1 11H9V9h2v4zm0-6H9V5h2v2z"/></svg>
+    </div>
+    <div>
+      <span class="trust-text-label">511 Yelp Reviews</span>
+      <span class="trust-text-sub">San Francisco location — 18 years in practice</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">
+      <svg viewBox="0 0 20 20"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zm0 6a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1v-2zm0 6a1 1 0 011-1h6a1 1 0 010 2H4a1 1 0 01-1-1z"/></svg>
+    </div>
+    <div>
+      <span class="trust-text-label">Two Locations</span>
+      <span class="trust-text-sub">126 Post St, SF + Burlingame Peninsula</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT / FOUNDER -->
+<section class="team-section">
+  <div class="team-inner">
+    <p class="section-label">The Practice</p>
+    <h2 class="section-h2" style="margin-bottom:10px;">Built on a different standard<em>.</em></h2>
+    <div class="founder-block">
+      <div class="founder-meta">
+        <div class="founder-name">Dr. Lisa Kang, MD</div>
+        <div class="founder-title">Co-Founder / Medical Director</div>
+        <ul class="founder-cred-list">
+          <li>MD — George Washington University School of Medicine</li>
+          <li>BS — University of California, Berkeley</li>
+          <li>Korean technique training — South Korean surgeons, thread lifting</li>
+          <li>18+ years in SF aesthetic medicine</li>
+          <li>Co-founded Serenity Aesthetics 2006</li>
+          <li>Media: Haute Living SF, Best of the Bay, KTVU Fox 2</li>
+        </ul>
+      </div>
+      <div class="founder-bio">
+        <p>Dr. Lisa Kang was born in South Korea and grew up in the Bay Area. She studied biochemistry at UC Berkeley, earned her MD at George Washington University, and returned to San Francisco to build Serenity Aesthetics alongside her brother Dr. David Kang in 2006.</p>
+        <p>Her training with South Korean aesthetic surgeons — specialists in precision micro-placement technique — is the foundation of how every provider at Serenity approaches injectables. The guiding principle: natural results that don't announce themselves. Results that look like the patient at their best, not like a procedure.</p>
+        <p>Members of the Serenity team travel the country training other providers in injectable technique. That is not a marketing claim. It is what happens when a practice reaches a level of volume and expertise that other providers seek out to learn from.</p>
+      </div>
+    </div>
+
+    <!-- Black Diamond Block -->
+    <div class="black-diamond-block">
+      <div class="diamond-icon">
+        <div class="diamond-icon-inner">TOP<br>25</div>
+      </div>
+      <div style="flex:1;">
+        <div class="diamond-text-label">Allergan Aesthetics</div>
+        <div class="diamond-text-title">Black Diamond Status — Top 25 in the Nation</div>
+        <div class="diamond-text-sub">Allergan awards Black Diamond to the highest-volume users of BOTOX, Juvederm, and the full Allergan aesthetics portfolio. Top 25 nationally means Serenity is performing injectable volume that almost no other practice in the Bay Area can match. Your injectors have seen more faces, more outcomes, and more variations than most practices will see in a decade.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KOREAN TECHNIQUE -->
+<section class="technique-section" id="technique">
+  <p class="section-label">The Approach</p>
+  <h2 class="section-h2">Korean precision technique — <em>what it actually means.</em></h2>
+  <div class="section-body">
+    <p>Most injectable protocols in Western aesthetic medicine treat the face by zone. Forehead. Crow's feet. Cheeks. Injections follow a standard map. Korean aesthetic technique was developed differently — in a market where "you had work done" is the worst outcome possible.</p>
+    <p>The result is a fundamentally different approach: smaller doses, more precise placement points, longer planning time, a full-face read before touching anything. The goal is always integration, not addition.</p>
+  </div>
+  <div class="technique-grid">
+    <div class="technique-card">
+      <div class="tech-label">Principle 1</div>
+      <div class="tech-title">Micro-Placement</div>
+      <div class="tech-body">Smaller amounts at more precise injection sites. More points, more control over how the product distributes. The result holds the position it was placed in.</div>
+    </div>
+    <div class="technique-card">
+      <div class="tech-label">Principle 2</div>
+      <div class="tech-title">Full-Face Reading</div>
+      <div class="tech-body">Every decision affects adjacent areas. The cheeks change how the midface reads. The jawline changes the relationship with the neck. A full assessment before any injection is non-negotiable.</div>
+    </div>
+    <div class="technique-card">
+      <div class="tech-label">Principle 3</div>
+      <div class="tech-title">Conservative Progression</div>
+      <div class="tech-body">Starting conservative and building over multiple sessions produces better long-term results than over-treating in one visit. The outcome compounds over time rather than requiring reversal or correction.</div>
+    </div>
+    <div class="technique-card">
+      <div class="tech-label">Principle 4</div>
+      <div class="tech-title">Patient-Specific</div>
+      <div class="tech-body">No two faces are treated identically. Korean technique is built around the individual face, not a template protocol. What works for one facial structure actively works against another.</div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <div class="reviews-inner">
+    <p class="section-label" style="margin-bottom:16px;">What Patients Say</p>
+    <h2 class="section-h2" style="margin-bottom:10px;">18 years. The same response<em>.</em></h2>
+    <div class="reviews-stats">
+      <div class="review-stat">
+        <div class="stat-number">511</div>
+        <div class="stat-label">Yelp reviews, San Francisco</div>
+      </div>
+      <div class="review-stat">
+        <div class="stat-number">18</div>
+        <div class="stat-label">Years in San Francisco since 2006</div>
+      </div>
+      <div class="review-stat">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Locations — SF + Burlingame Peninsula</div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-quote">"You wouldn't even know. That's the whole point — it just looks like me, but better."</p>
+        <div class="review-source">Yelp review, San Francisco</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-quote">"Lisa is no-nonsense and an expert at what she does. Her injection skills are superb. I've been coming for years and won't go anywhere else."</p>
+        <div class="review-source">Yelp review, San Francisco</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-quote">"Price point is reasonable, appointment was easy to get, results are fantastic. Exactly what good Botox is supposed to look like."</p>
+        <div class="review-source">Yelp review, San Francisco</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations-section">
+  <p class="section-label">Two Locations</p>
+  <h2 class="section-h2">San Francisco + <em>Burlingame.</em></h2>
+  <div class="locations-grid">
+    <div class="location-card">
+      <div class="location-label">San Francisco</div>
+      <div class="location-name">126 Post Street</div>
+      <div class="location-address">2nd & 6th Floors<br>San Francisco, CA 94108<br>Union Square</div>
+      <a href="tel:4157819200" class="location-phone">(415) 781-9200</a>
+      <div class="location-hours">Mon–Fri 9:30am – 5:00pm<br>Saturday 10:00am – 2:00pm</div>
+    </div>
+    <div class="location-card">
+      <div class="location-label">Peninsula</div>
+      <div class="location-name">1720 El Camino Real</div>
+      <div class="location-address">Suite 160<br>Burlingame, CA 94010<br>El Camino Real</div>
+      <a href="tel:6508877777" class="location-phone">(650) 887-7777</a>
+      <div class="location-hours">Hours vary — call or book online</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FORM -->
+<section class="cta-section" id="consult">
+  <div class="cta-inner">
+    <p class="cta-label">Book a Consultation</p>
+    <h2 class="cta-h2">Start with a conversation.</h2>
+    <p class="cta-sub">Tell us what you are considering and which location works best. One of our providers will reach out to confirm your appointment and answer any questions before you come in.</p>
+    <div class="cta-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="First name">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Last name">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="you@email.com">
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="(415) 000-0000">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group form-full">
+          <label>Preferred Location</label>
+          <select>
+            <option value="">Select a location</option>
+            <option>San Francisco — 126 Post Street, Union Square</option>
+            <option>Burlingame — 1720 El Camino Real</option>
+            <option>No preference</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group form-full">
+          <label>What are you considering?</label>
+          <select>
+            <option value="">Select a treatment area</option>
+            <option>Botox — forehead, brow, or eye area</option>
+            <option>Dermal fillers — cheeks, lips, or jawline</option>
+            <option>Thread lift</option>
+            <option>Body contouring (CoolSculpting, CoolTone)</option>
+            <option>Laser resurfacing (Halo, MOXI, BBL)</option>
+            <option>Functional health / weight management</option>
+            <option>Not sure — looking for a recommendation</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group form-full">
+          <label>Anything else we should know?</label>
+          <textarea placeholder="Previous treatments, questions, or what you're hoping for..."></textarea>
+        </div>
+      </div>
+      <button class="form-submit" type="submit">Request My Consultation</button>
+      <p class="form-note">SF: (415) 781-9200 &nbsp;|&nbsp; Burlingame: (650) 887-7777 &nbsp;|&nbsp; serenitymedspa.com</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Serenity Aesthetics & Wellness</strong></p>
+  <p style="margin-top:6px;">San Francisco: 126 Post Street, 2nd & 6th Floors, SF CA 94108 &nbsp;|&nbsp; (415) 781-9200</p>
+  <p style="margin-top:4px;">Burlingame: 1720 El Camino Real, Suite 160, Burlingame CA 94010 &nbsp;|&nbsp; (650) 887-7777</p>
+  <p style="margin-top:8px;">Dr. Lisa Kang, MD — Co-Founder &nbsp;|&nbsp; Allergan Black Diamond — Top 25 Practice in the Nation</p>
+</footer>
+
+</body>
+</html>
